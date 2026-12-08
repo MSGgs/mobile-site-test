@@ -1,0 +1,54 @@
+body{
+    margin: 0;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: rgb(14, 13, 13);
+    color: aliceblue;
+}
+.logo{
+    font-size: 24px;
+    font-weight: bold;
+}
+.navigation{
+    display: flex;
+    gap: 30px;
+}
+.navigation a{
+    color: aliceblue;
+    text-decoration: none;
+}
+.menu-button{
+    display: none;
+}
+.cards{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 30px;
+}
+.card{
+    padding: 15px;
+    background-color: rgb(97, 97, 97);
+    border-radius: 15px;
+    color: aliceblue;
+}
+
+@media(max-width:600px){
+    .header{
+        padding: 15px 20px;
+    }
+    .navigation{
+        display: none;
+    }
+    .menu-button{
+        display: block;
+    }
+    .cards{
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+}
