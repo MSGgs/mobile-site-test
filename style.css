@@ -46,6 +46,9 @@ header{
     }
     .menu-button{
         display: block;
+        border: none;
+        background-color: rgb(238,238,238);
+        border-radius: 5px;
     }
     .cards{
         grid-template-columns: 1fr;
